@@ -23,5 +23,6 @@ CISC 520 course project: Frequent Mental Distress (FMD) among U.S. adults using 
 - Leakage: `MENTHLTH`, `POORHLTH`, `ADDEPEV3` are excluded from predictors. `DECIDE` (difficulty concentrating "because of a physical, mental, or emotional condition") is treated as near-leakage and also excluded from the core set (strongest association, Cramér's V 0.36).
 - Every table/figure is followed by a numeric "Finding Fn" markdown cell; the method proposal cites these by number, so renumbering findings means updating §8–§10 too.
 - Social-determinant items (`SDLONELY`, `EMTSUPRT`, `LSATISFY`, `SDHBILLS`, `SDHFOOD1`) are asked of only a subset, so they are kept out of the core predictor set (optional sub-analysis only).
+- The "Key results at a glance" box (top) and §11.3 (outreach) hard-code numbers and cite Finding numbers; update them whenever a Finding changes. Section headings carry `<a id="secN">` anchors used by the Contents table.
 - Findings are cross-sectional associations, not causal claims.
 - The notebook source contains non-ASCII characters; open files with `encoding="utf8"` on Windows.
